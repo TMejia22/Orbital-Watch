@@ -1,39 +1,39 @@
 {
-  "updatedAt": "2026-12-17T21:48:34.256557+00:00",
+  "updatedAt": "2026-12-18T01:13:33.229606+00:00",
   "objects": {
     "v1": {
       "name": "Voyager 1",
-      "xAU": -32.25505650395311,
-      "yAU": -137.42991137217726,
-      "distanceFromSunKm": 25830740901.34872,
-      "distanceFromSunDisplay": "25830.7 M km",
-      "distanceFromEarthKm": 25950117781.480892,
-      "distanceFromEarthDisplay": "25950.1 M km",
-      "lightTimeDisplay": "24.04 hr"
+      "xAU": -32.256251456729274,
+      "yAU": -137.43777263173467,
+      "distanceFromSunKm": 25832199463.80507,
+      "distanceFromSunDisplay": "25832.2 M km",
+      "distanceFromEarthKm": 25951254539.7789,
+      "distanceFromEarthDisplay": "25951.3 M km",
+      "lightTimeDisplay": "24.05 hr"
     },
     "v2": {
       "name": "Voyager 2",
-      "xAU": 40.077203113375816,
-      "yAU": -105.87971855874625,
-      "distanceFromSunKm": 21654993328.952908,
-      "distanceFromSunDisplay": "21655.0 M km",
-      "distanceFromEarthKm": 21758675664.820553,
-      "distanceFromEarthDisplay": "21758.7 M km",
+      "xAU": 40.07963084394914,
+      "yAU": -105.88511293182378,
+      "distanceFromSunKm": 21656293399.33703,
+      "distanceFromSunDisplay": "21656.3 M km",
+      "distanceFromEarthKm": 21760842402.788742,
+      "distanceFromEarthDisplay": "21760.8 M km",
       "lightTimeDisplay": "20.16 hr"
     },
     "jwst": {
       "name": "James Webb (JWST)",
-      "xAU": 0.09312425941888311,
-      "yAU": 0.9908767461577487,
-      "distanceFromSunKm": 148886698.57113555,
+      "xAU": 0.07568396410772223,
+      "yAU": 0.9922593138811868,
+      "distanceFromSunKm": 148871494.34631708,
       "distanceFromSunDisplay": "148.9 M km",
-      "distanceFromEarthKm": 1701453.4475562715,
-      "distanceFromEarthDisplay": "1,701,453 km",
+      "distanceFromEarthKm": 1701985.9221803725,
+      "distanceFromEarthDisplay": "1,701,986 km",
       "lightTimeDisplay": "5.7 s"
     }
   },
   "earth": {
-    "xAU": 0.09140117427084128,
-    "yAU": 0.9798889815221494
+    "xAU": 0.07397837216418522,
+    "yAU": 0.9812630002170726
   }
 }
