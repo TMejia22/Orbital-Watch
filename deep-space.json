@@ -1,39 +1,39 @@
 {
-  "updatedAt": "2026-12-19T22:47:21.883145+00:00",
+  "updatedAt": "2026-12-20T01:41:23.297203+00:00",
   "objects": {
     "v1": {
       "name": "Voyager 1",
-      "xAU": -32.25744640042875,
-      "yAU": -137.44563389231422,
-      "distanceFromSunKm": 25833658025.986248,
-      "distanceFromSunDisplay": "25833.7 M km",
-      "distanceFromEarthKm": 25952354613.329075,
-      "distanceFromEarthDisplay": "25952.4 M km",
+      "xAU": -32.25864133500262,
+      "yAU": -137.45349515388423,
+      "distanceFromSunKm": 25835116587.88707,
+      "distanceFromSunDisplay": "25835.1 M km",
+      "distanceFromEarthKm": 25953418144.953415,
+      "distanceFromEarthDisplay": "25953.4 M km",
       "lightTimeDisplay": "24.05 hr"
     },
     "v2": {
       "name": "Voyager 2",
-      "xAU": 40.0820585775877,
-      "yAU": -105.89050730349247,
-      "distanceFromSunKm": 21657593471.14793,
-      "distanceFromSunDisplay": "21657.6 M km",
-      "distanceFromEarthKm": 21762976836.817345,
-      "distanceFromEarthDisplay": "21763.0 M km",
-      "lightTimeDisplay": "20.16 hr"
+      "xAU": 40.08448631434112,
+      "yAU": -105.89590167372096,
+      "distanceFromSunKm": 21658893544.383957,
+      "distanceFromSunDisplay": "21658.9 M km",
+      "distanceFromEarthKm": 21765078749.007812,
+      "distanceFromEarthDisplay": "21765.1 M km",
+      "lightTimeDisplay": "20.17 hr"
     },
     "jwst": {
       "name": "James Webb (JWST)",
-      "xAU": 0.058219918719660924,
-      "yAU": 0.9933372335741213,
-      "distanceFromSunKm": 148856592.64582276,
-      "distanceFromSunDisplay": "148.9 M km",
-      "distanceFromEarthKm": 1702397.1908562223,
-      "distanceFromEarthDisplay": "1,702,397 km",
+      "xAU": 0.04073737415266414,
+      "yAU": 0.9941100829623922,
+      "distanceFromSunKm": 148842001.58375603,
+      "distanceFromSunDisplay": "148.8 M km",
+      "distanceFromEarthKm": 1702631.3705039695,
+      "distanceFromEarthDisplay": "1,702,631 km",
       "lightTimeDisplay": "5.7 s"
     }
   },
   "earth": {
-    "xAU": 0.056534224429281695,
-    "yAU": 0.9823324409991693
+    "xAU": 0.039074118019585886,
+    "yAU": 0.9830972745038036
   }
 }
