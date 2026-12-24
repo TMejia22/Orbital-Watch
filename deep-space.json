@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:24:19.124341+00:00",
+  "updatedAt": "2026-12-24T23:55:00.182150+00:00",
   "objects": {
     "v1": {
       "name": "Voyager 1",
@@ -23,12 +23,12 @@
     },
     "jwst": {
       "name": "James Webb (JWST)",
-      "xAU": -0.029272534777320044,
-      "yAU": 0.9941455279202734,
-      "distanceFromSunKm": 148786919.7979789,
+      "xAU": -0.02927289607267866,
+      "yAU": 0.9941460433464019,
+      "distanceFromSunKm": 148786998.48438132,
       "distanceFromSunDisplay": "148.8 M km",
-      "distanceFromEarthKm": 1700768.4968862839,
-      "distanceFromEarthDisplay": "1,700,768 km",
+      "distanceFromEarthKm": 1700837.880454006,
+      "distanceFromEarthDisplay": "1,700,838 km",
       "lightTimeDisplay": "5.7 s"
     }
   },
